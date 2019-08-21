@@ -11,16 +11,17 @@ CEM files start with a header, including the magic number, version, and model da
 
 | Type   | Name          | Description
 | ------ | ------------- | ----- 
-| u32    | magic number  | Should always match `0x464D5353`, or `SSMF` in little endian.
-| u16    | major version | Should always match `2`.
-| u16    | minor version | Should always match `0`.
-| u32    | triangles     | How many triangles the model has in the largest LOD level.
-| u32    | vertices      | How many vertices the model has in each frame
-| u32    | tag points    | How many tag points the model has in each frame
-| u32    | materials     | How many materials the model has, must be at least 1
-| u32    | frames        | How many frames the model has, must be at least 1
-| u32    | child models  | How many children models this file has
-| u32    | lod levels    | The number of levels of detail this model has, must be at least 1
+| u32 | magic number  | Should always match `0x464D5353`, or `SSMF` in little endian.
+| u16 | major version | Should always match `2`.
+| u16 | minor version | Should always match `0`.
+| u32 | triangles     | How many triangles the model has in the largest LOD level.
+| u32 | vertices      | How many vertices the model has in each frame
+| u32 | tag points    | How many tag points the model has in each frame
+| u32 | materials     | How many materials the model has, must be at least 1
+| u32 | frames        | How many frames the model has, must be at least 1
+| u32 | child models  | How many children models this file has
+| u32 | lod levels    | The number of levels of detail this model has, must be at least 1
+| u32 | unknown | this value seems to be `11` most of the time (?)
 | string | name          | The model's name, usually just "Scene Root" by default.
 | point3 | center        | The center of the bounding box that contains every vertex in the model
 
