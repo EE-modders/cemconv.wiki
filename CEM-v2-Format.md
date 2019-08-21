@@ -97,7 +97,7 @@ The format is an array of 16 `f32`s corresponding to each element.
 
 ## Data types overview
 
-| data type | width               | s / u | range |
+| data type | width | s / u | range |
 | :-----------: | :-------------------: | :------------------------: | :-------: |
 | s8 | 8 bits (1 byte) | signed | -128 to +127 |
 | s16 | 16 bits (2 bytes) | signed | -32,768 to +32,767 |
