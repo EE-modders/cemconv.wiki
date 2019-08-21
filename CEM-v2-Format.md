@@ -97,15 +97,15 @@ The format is an array of 16 `f32`s corresponding to each element.
 
 ## Data types overview
 
-| data type | width | s/u | range |
+| data type | width               | s / u | range |
 | :-----------: | :-------------------: | :------------------------: | :-------: |
 | s8 | 8 bits (1 byte) | signed | -128 to +127 |
 | s16 | 16 bits (2 bytes) | signed | -32,768 to +32,767 |
 | s32 | 32 bits (4 bytes) | signed | -2,147,483,648 to +2,147,483,647 |
-| s64 | 64 bits (8 bytes) | signed | −9,223,372,036,854,775,808to 9,223,372,036,854,775,807 |
+| s64 | 64 bits (8 bytes) | signed | −9,223,372,036,854,775,808 to 9,223,372,036,854,775,807 |
 | u8 | 8 bits (1 byte) | unsigned | 0 to +255 |
 | u16 | 16 bits (2 bytes) | unsigned | 0 to +65,535 |
 | u32 | 32 bits (4 bytes) | unsigned | 0 to +4,294,967,295 |
-| u64| 64 bits (8 bytes) | unsigned | 0 to +18,446,744,073,709,551,615 |
+| u64 | 64 bits (8 bytes) | unsigned | 0 to +18,446,744,073,709,551,615 |
 | point | 1,2,3 or 4 bytes | generic ||
 | f32 | 4 bytes IEEE 754 | signed ||
